@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brown-dark: #40342B;
+  --brown-medium: #8B6C5C;
+  --beige: #D9C89E;
+  --gold: #B3854B;
 }
 
 @theme inline {
@@ -21,6 +23,16 @@
 
 body {
   background: var(--background);
+  background-color: #40342B;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.6s ease-in;
 }
