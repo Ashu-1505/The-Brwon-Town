@@ -63,7 +63,7 @@ export default async function ProductPage({ params }: any) {
             </a>
 
             <a
-              href="https://wa.me/916374797220?text=Hi!%20Just%20found%20my%20shade%20%F0%9F%A4%8E%20"
+              href="https://wa.me/916374797220?text=Hi!%20Just%20found%20my%20shade%20"
               target="_blank"
               className="px-6 py-2 bg-[#B3854B] text-black hover:opacity-90 transition text-sm"
             >

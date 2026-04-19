@@ -27,8 +27,8 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: "The Brwon Town",
-    template: "%s | The Brwon Town",
+    default: "The BrwonTown",
+    template: "%s | The BrwonTown",
   },
   description:
     "The Brwon Town is a modern clothing brand focused on minimal streetwear and brown aesthetics.",
